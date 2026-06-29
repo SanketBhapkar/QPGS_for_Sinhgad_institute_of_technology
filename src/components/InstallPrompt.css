@@ -1,0 +1,142 @@
+/* InstallPrompt: Banner for PWA installation */
+.install-prompt {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: white;
+  padding: 12px 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+  animation: slideDown 0.4s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.install-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.install-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.install-text {
+  flex: 1;
+}
+
+.install-title {
+  margin: 0;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 1.2;
+}
+
+.install-subtitle {
+  margin: 4px 0 0 0;
+  font-size: 13px;
+  opacity: 0.9;
+  line-height: 1.2;
+}
+
+.install-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.install-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.install-btn-primary {
+  background: white;
+  color: #2563eb;
+  padding: 8px 20px;
+}
+
+.install-btn-primary:hover {
+  background: #f3f4f6;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.install-btn-primary:active {
+  transform: translateY(0);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.install-btn-secondary {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 8px 12px;
+  min-width: 36px;
+  min-height: 36px;
+}
+
+.install-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.install-btn-secondary:active {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* Responsive: Stack on small screens */
+@media (max-width: 640px) {
+  .install-prompt {
+    padding: 10px 12px;
+    margin: 8px 0;
+  }
+
+  .install-content {
+    gap: 8px;
+  }
+
+  .install-icon {
+    font-size: 20px;
+  }
+
+  .install-title {
+    font-size: 14px;
+  }
+
+  .install-subtitle {
+    font-size: 12px;
+  }
+
+  .install-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .install-btn-primary {
+    padding: 6px 16px;
+  }
+}
+
+/* Hidden by default on installed app or desktop */
+@media (display-mode: standalone) {
+  .install-prompt {
+    display: none;
+  }
+}
