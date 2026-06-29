@@ -224,7 +224,7 @@ https://github.com/SanketBhapkar
 
 ### LinkedIn
 
-https://www.linkedin.com/in/sanket-bhapkar-66127a2b9/
+https://www.linkedin.com/in/sanket-bhapkar-66127a2b9
 
 ---
 
